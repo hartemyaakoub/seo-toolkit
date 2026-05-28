@@ -1,0 +1,38 @@
+{
+  "name": "@mystoq/seo-toolkit",
+  "version": "0.1.0",
+  "description": "Comprehensive SEO toolkit: llms.txt + sitemap + Schema.org JSON-LD + OpenGraph + hreflang. Built for the modern AI-aware web.",
+  "main": "src/index.js",
+  "type": "module",
+  "files": ["src/", "README.md", "LICENSE"],
+  "keywords": [
+    "seo",
+    "llms.txt",
+    "sitemap",
+    "schema-org",
+    "json-ld",
+    "opengraph",
+    "hreflang",
+    "robots-txt",
+    "ai-seo",
+    "geo",
+    "mystoq",
+    "tkawen"
+  ],
+  "author": "Hartem Yaakoub <yaakoub.hartem.mhsi@gmail.com>",
+  "license": "MIT",
+  "homepage": "https://mystoq.com/tools",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hartemyaakoub/seo-toolkit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/hartemyaakoub/seo-toolkit/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
